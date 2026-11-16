@@ -1,5 +1,5 @@
 /**
- * estate-scripts recursive autonomous fallback.
+ * Pens-scripts recursive autonomous fallback.
  *
  * A multi-level, self-healing control structure for agentic tool use.
  * Grounded in the agentic loop (ReAct 2210.03629 / Reflexion 2303.11366):
@@ -106,7 +106,7 @@ export function scaffold(
   name: string,
   body: string,
 ): { path: string; body: string } {
-  return { path: `/tmp/estate-scripts-scaffold/${name}`, body };
+  return { path: `/tmp/Pens-scripts-scaffold/${name}`, body };
 }
 
 /** Borrow a known-good pattern from the GHAS mesh (returns a stub descriptor). */

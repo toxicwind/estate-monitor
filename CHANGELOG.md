@@ -10,4 +10,4 @@ Auto-backfilled from git history 2026-11-02 (real commits only).
 
 ## 2026-10-16
 - moon: project scaffold (3a2dfdd)
-- init estate-monitor (41c051e)
+- init Pens-monitor (41c051e)

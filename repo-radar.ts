@@ -1,5 +1,5 @@
 /**
- * estate-scripts repo-radar — discovers cutting-edge agent/autonomy patterns on
+ * Pens-scripts repo-radar — discovers cutting-edge agent/autonomy patterns on
  * GitHub via GHAS and ranks them for auto-audit.
  *
  * Concept borrowed from the HF "repo discovery" algorithm the user referenced:

@@ -1,6 +1,6 @@
 /**
- * estate-scripts process Watchdog — borrowed + adapted from instar's SessionWatchdog
- * (JKHeadley/instar, MIT-ish). The estate-scripts stack runs long builds/tests via
+ * Pens-scripts process Watchdog — borrowed + adapted from instar's SessionWatchdog
+ * (JKHeadley/instar, MIT-ish). The Pens-scripts stack runs long builds/tests via
  * `mcp-background-job`; a command that hangs (e.g. `crontab -` waiting on stdin,
  * a wedged `cargo`) must be auto-recovered, not left spinning.
  *
@@ -15,7 +15,7 @@
  *  - Outcome tracking: 60s after an intervention, check whether the session
  *    recovered or died, and record it.
  *
- * Differences from instar (estate-scripts-specific):
+ * Differences from instar (Pens-scripts-specific):
  *  - Pure + socket-free (no tmux; we operate on PIDs the caller supplies), so
  *    it is unit-testable like the rest of the monitor core.
  *  - The "LLM judge" is injected as a `StuckJudge` async function (defaults to
