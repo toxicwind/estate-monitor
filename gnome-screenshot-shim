@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# estate-scripts monitor shim: computer-use-linux (mcpproxy) expects a
+# pens-scripts monitor shim: computer-use-linux (mcpproxy) expects a
 # `gnome-screenshot` binary. On Hyprland (Wayland) there is no GNOME,
 # so we route to `grim`. Honors -o/--output to target a specific
 # monitor (e.g. DP-1, the user's non-vertical display).
